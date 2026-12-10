@@ -9,6 +9,7 @@ local lsp_servers = {
 	"yamlls",
 	"pyright",
 	"nil_ls",
+	"ts_ls",
 }
 
 if use_mason then
